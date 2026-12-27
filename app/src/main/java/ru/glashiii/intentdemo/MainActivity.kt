@@ -34,7 +34,7 @@ class MainActivity : AppCompatActivity() {
 
         binding.btnImplicit.setOnClickListener {
             val text = readInput() ?: return@setOnClickListener
-            val intent = Intent("$PK.ACTION_SHOW_TEXT").apply {
+            val intent = Intent("ru.glashiii.intentdemo.ACTION_SHOW_TEXT").apply {
                 putExtra(EXTRA_TEXT, text)
             }
             startActivity(intent)
