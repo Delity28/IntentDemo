@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">Intent Demo</string>
+    <string name="input_hint">Введите текст</string>
+    <string name="default_text">Привет из Android Studio</string>
+    <string name="btn_explicit">Обычный Intent</string>
+    <string name="btn_implicit">Неявный Intent</string>
+    <string name="empty_error">Введите текст перед отправкой</string>
+    <string name="target_format">%1$s (Intent)</string>
+</resources>
