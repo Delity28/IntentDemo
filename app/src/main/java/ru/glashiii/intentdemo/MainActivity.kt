@@ -20,7 +20,7 @@ class MainActivity : AppCompatActivity() {
 
         ViewCompat.setOnApplyWindowInsetsListener(binding.rootContainer) { view, insets ->
             val bars = insets.getInsets(WindowInsetsCompat.Type.systemBars() or WindowInsetsCompat.Type.ime())
-            view.setPadding(bars.left + 24, bars.top + 24, bars.right + 24, bars.bottom + 24)
+            view.setPadding(bars.left, bars.top, bars.right, bars.bottom)
             insets
         }
 
@@ -34,7 +34,7 @@ class MainActivity : AppCompatActivity() {
 
         binding.btnImplicit.setOnClickListener {
             val text = readInput() ?: return@setOnClickListener
-            val intent = Intent("ru.glashiii.intentdemo.ACTION_SHOW_TEXT").apply {
+            val intent = Intent(ACTION_SHOW_TEXT).apply {
                 putExtra(EXTRA_TEXT, text)
             }
             startActivity(intent)
@@ -54,5 +54,6 @@ class MainActivity : AppCompatActivity() {
 
     companion object {
         const val EXTRA_TEXT = "extra_text"
+        const val ACTION_SHOW_TEXT = "ru.glashiii.intentdemo.ACTION_SHOW_TEXT"
     }
 }
