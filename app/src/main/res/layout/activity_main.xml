@@ -1,48 +1,17 @@
 <?xml version="1.0" encoding="utf-8"?>
-<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
-    android:id="@+id/rootContainer"
-    android:layout_width="match_parent"
-    android:layout_height="match_parent"
-    android:orientation="vertical"
-    android:padding="24dp">
-
-    <com.google.android.material.textfield.TextInputLayout
-        style="@style/Widget.Material3.TextInputLayout.OutlinedBox"
-        android:layout_width="match_parent"
-        android:layout_height="wrap_content"
-        android:hint="@string/input_hint">
-
-        <com.google.android.material.textfield.TextInputEditText
-            android:id="@+id/inputText"
-            android:layout_width="match_parent"
-            android:layout_height="wrap_content"
-            android:inputType="textCapSentences"
-            android:text="@string/default_text" />
-    </com.google.android.material.textfield.TextInputLayout>
-
-    <Button
-        android:id="@+id/btnExplicit"
-        android:layout_width="match_parent"
-        android:layout_height="wrap_content"
-        android:layout_marginTop="16dp"
-        android:minHeight="54dp"
-        android:text="@string/btn_explicit" />
-
-    <Button
-        android:id="@+id/btnImplicit"
-        style="@style/Widget.Material3.Button.TonalButton"
-        android:layout_width="match_parent"
-        android:layout_height="wrap_content"
-        android:layout_marginTop="12dp"
-        android:minHeight="54dp"
-        android:text="@string/btn_implicit" />
-
-    <TextView
-        android:id="@+id/errorText"
-        android:layout_width="match_parent"
-        android:layout_height="wrap_content"
-        android:layout_marginTop="12dp"
-        android:textColor="?attr/colorError"
-        android:visibility="gone" />
-
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/rootContainer" android:layout_width="match_parent"
+    android:layout_height="match_parent" android:fillViewport="true">
+<LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:padding="24dp">
+<TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/title" android:layout_marginTop="16dp" android:textAppearance="?attr/textAppearanceHeadlineMedium" />
+<TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/subtitle" android:layout_marginTop="8dp" android:textAppearance="?attr/textAppearanceBodyLarge" />
+<com.google.android.material.textfield.TextInputLayout style="@style/Widget.Material3.TextInputLayout.OutlinedBox" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="24dp" android:hint="@string/input_hint">
+<com.google.android.material.textfield.TextInputEditText android:id="@+id/inputText" android:layout_width="match_parent" android:layout_height="wrap_content" android:inputType="textCapSentences" android:text="@string/default_text" />
+</com.google.android.material.textfield.TextInputLayout>
+<TextView android:id="@+id/errorText" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="8dp" android:textAppearance="?attr/textAppearanceBodyMedium" android:textColor="?attr/colorError" android:visibility="gone" />
+<Button android:id="@+id/btnExplicit" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="16dp" android:minHeight="56dp" android:text="@string/btn_explicit" android:textColor="@color/white" app:backgroundTint="@color/explicit" />
+<TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/hint_explicit" android:layout_marginTop="4dp" android:textAppearance="?attr/textAppearanceBodyMedium" />
+<Button android:id="@+id/btnImplicit" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="20dp" android:minHeight="56dp" android:text="@string/btn_implicit" android:textColor="@color/white" app:backgroundTint="@color/implicit" />
+<TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/hint_implicit" android:layout_marginTop="4dp" android:textAppearance="?attr/textAppearanceBodyMedium" />
 </LinearLayout>
+</ScrollView>

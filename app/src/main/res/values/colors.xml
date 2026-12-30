@@ -2,4 +2,8 @@
 <resources>
     <color name="black">#FF000000</color>
     <color name="white">#FFFFFFFF</color>
+    <color name="explicit">#1565C0</color>
+    <color name="implicit">#C2410C</color>
+    <color name="explicit_bg">#DBEAFE</color>
+    <color name="implicit_bg">#FFEDD5</color>
 </resources>

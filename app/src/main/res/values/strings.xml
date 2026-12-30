@@ -2,8 +2,20 @@
     <string name="app_name">Intent Demo</string>
     <string name="input_hint">Введите текст</string>
     <string name="default_text">Привет из Android Studio</string>
-    <string name="btn_explicit">Обычный Intent</string>
-    <string name="btn_implicit">Неявный Intent</string>
+    <string name="btn_explicit">Открыть: явный (обычный) Intent</string>
+    <string name="btn_implicit">Открыть: неявный Intent</string>
     <string name="empty_error">Введите текст перед отправкой</string>
     <string name="target_format">%1$s (Intent)</string>
+    <string name="title">Явный и неявный Intent</string>
+    <string name="subtitle">Отправьте текст на второй экран двумя способами</string>
+    <string name="hint_explicit">Получатель указан в коде: TargetActivity</string>
+    <string name="hint_implicit">Указано только действие (action), получателя ищет Android</string>
+    <string name="type_explicit">ЯВНЫЙ Intent</string>
+    <string name="type_implicit">НЕЯВНЫЙ Intent</string>
+    <string name="details_explicit">Action: нет\nОткрыт компонент: %1$s\n\nПриложение само назвало класс получателя.</string>
+    <string name="details_implicit">Action: %1$s\nОткрыт компонент: %2$s\n\nAndroid нашёл получателя по intent-filter в манифесте.</string>
+    <string name="second_receiver">Получатель №2</string>
+    <string name="first_receiver">Получатель №1</string>
+    <string name="btn_back">Назад</string>
 </resources>
+
